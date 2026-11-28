@@ -3,11 +3,7 @@
 
 #include "utils.h"
 
-enum LightMode {
-    LIGHT_OFF = 0,
-    LIGHT_NORMAL = 1,
-    LIGHT_BRIGHT = 2
-};
+enum LightMode { LIGHT_OFF = 0, LIGHT_NORMAL = 1, LIGHT_BRIGHT = 2 };
 
 struct Lantern {
     int oil;
@@ -24,7 +20,12 @@ struct Player {
     int gold;
     int x, y; 
     int inventory[INVENTORY_SIZE];
-    struct Lantern lantern; // Вложенная структура
+    struct Lantern lantern;
+    
+    int attack;
+    int defense;
+    int exp;
+    int level;
 };
 
 struct Player* createPlayer(void);
@@ -35,8 +36,9 @@ void putItemInSlot(struct Player *p, char item_names[MAX_ITEMS][MAX_NAME_LEN]);
 void throwItemFromSlot(struct Player *p, char item_names[MAX_ITEMS][MAX_NAME_LEN]);
 void invertInventory(struct Player *p, char item_names[MAX_ITEMS][MAX_NAME_LEN]);
 void searchItemByName(struct Player *p, char item_names[MAX_ITEMS][MAX_NAME_LEN]);
-
 void buyLanternOil(struct Player *p);
 
+// Новая функция для прокачки
+void addExperience(struct Player *p, int amount);
+
 #endif // PLAYER_H
- 
