@@ -94,7 +94,7 @@ int main(void) {
             case ACT_TIME_MENU: timeMenu(&day, &hour, player); break;
             case ACT_DIARY: writeDiary(player->name, day, hour, player->inventory, item_names); break;
             case ACT_NPC: processNpcTemplate(player->name, day, player->inventory, item_names); break;
-            case ACT_ADVENTURE: playAdventure(player, &day, &hour); break;
+            case ACT_ADVENTURE: playAdventure(player, &day, &hour, item_names); break;
             case ACT_BUY_OIL: buyLanternOil(player); break;
             case ACT_EXIT: break;
             default: printf("Неверный пункт.\n"); break;
