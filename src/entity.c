@@ -81,7 +81,7 @@ void interactWithEntity(struct Player *p, struct Entity *ent, int depth, char it
         if (ent->hp <= 0) {
             ent->is_alive = 0;
             
-            // Начисляем опыт ЗА УНИЧТОЖЕНИЕ (всегда, даже если рюкзак полон)
+            // Начисляем опыт ЗА УНИЧТОЖЕНИЕ
             addExperience(p, 5); 
             
             // Ищем свободный слот
