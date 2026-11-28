@@ -162,7 +162,7 @@ void playAdventure(struct Player *p, int *day, int *hour, char item_names[MAX_IT
             }
         }
 
-        // Проверка на лестницу (ТЕПЕРЬ БЕЗ ПРОВЕРКИ ОПЫТА)
+        // Проверка на лестницу 
         if (m->grid[p->y][p->x] == 'D' && !ent) {
             int next_depth = m->depth + 1;
             destroyMap(&m);
